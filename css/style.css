@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-black;
+}
+
+.bth {
+  @apply bg-black text-red-800 rounded-2xl border-3 border-red-800 py-2 px-6 font-bold
+}
+
+.bth-danger {
+  @apply bg-black text-red-800 rounded-2xl border-3 border-red-800 py-2 px-6 font-bold
+}
+
+button {
+  cursor: pointer;
+transition: transform 0.2s ease;
+  &:hover {
+    color: red;
+    box-shadow: 0 0px 24px red;
+
+    transform: scale(1.1);
+  }
+
+  &:active {
+    transform: scale(0.99);
+  }
+}
+
+
+select{
+  transition: scale(1);
+  transition: transform 0.2s ease;
+}
+select,
+::picker(select) {
+  appearance: base-select;
+  background-color: black;
+  color: rgb(176, 1, 1);
+
+  &:hover {
+    background-color: black;
+    color: red;
+    box-shadow: 0 0px 24px rgb(176, 1, 1);
+    transform: scale(1.05);
+  }
+
+  &:active {
+    background-color: black;
+    color: rgb(176, 1, 1);
+  }
+
+}
+
+
+option {
+  transition: transform 0.2s ease;
+  padding-left: 20px;
+  padding-right: 20px;
+
+  &:hover {
+    background-color: rgb(176, 1, 1);
+    color: black;
+    box-shadow: 0 0px 24px rgb(176, 1, 1);
+    transform: scale(1.1);
+  }
+
+  &:focus {
+    background-color: rgb(176, 1, 1);
+    color: black
+  }
+
+  &:active {
+    transform: scale(0.99);
+  }
+}
+
+
+
+
+option::checkmark {
+  display: none;
+
+}
